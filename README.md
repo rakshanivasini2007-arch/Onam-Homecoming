@@ -1,32 +1,40 @@
-# React + TypeScript + Vite
+# 🌼 Onam Homecoming – Kerala Festive Travel Portal
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A Kerala-themed festive travel portal designed to make Onam travel planning easier and more convenient.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- 🚌 Bus and train travel search
+- 🔍 Travel filtering and sorting
+- 💺 Interactive seat and berth selection
+- 🎫 Booking confirmation interface
+- 👨‍👩‍👧 Family pickup coordination
+- 🌼 Onam-inspired user interface
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- HTML
+- CSS
+- JavaScript
 
-## Expanding the Oxlint configuration
+## 🌐 Live Demo
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+Coming Soon!
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+## 📸 Project Screenshots
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+The project includes:
+- Homepage
+- Travel Search
+- Seat Selection
+- Booking Confirmation
+
+## 👩‍💻 Developed By
+
+**Rakshanivasini AG**
+
+Sri Krishna College of Engineering and Technology, Coimbatore.
+
+## 🎯 Project Objective
+
+To create a convenient festive travel planning experience inspired by Kerala's Onam celebrations.
